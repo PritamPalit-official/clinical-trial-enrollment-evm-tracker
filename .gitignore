@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.streamlit/
+*.log
+.DS_Store
+Thumbs.db
+data/raw/*.csv
+!data/raw/.gitkeep

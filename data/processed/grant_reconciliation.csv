@@ -1,0 +1,181 @@
+Grant_ID,Site_ID,Site_Name,Region,Country,Milestone_Name,Milestone_Date,CRF_Locked,Gross_Earned_USD,Holdback_15Pct_USD,Base_Payable_85Pct_USD,Holdback_Released_USD,Holdback_Retained_USD,Net_Disbursed_USD
+GR-0001,SITE-001,St. Jude Medical Center - UNI1,NA,United States,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,67187.6,10078.14,57109.46,10078.14,0.0,67187.6
+GR-0002,SITE-001,St. Jude Medical Center - UNI1,NA,United States,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,107500.16,16125.02,91375.14,16125.02,0.0,107500.16
+GR-0003,SITE-001,St. Jude Medical Center - UNI1,NA,United States,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,No,94062.64,14109.4,79953.24,0.0,14109.4,79953.24
+GR-0004,SITE-002,University Clinical Institute - UNI2,NA,United States,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,92984.96,13947.74,79037.22,13947.74,0.0,92984.96
+GR-0005,SITE-002,University Clinical Institute - UNI2,NA,United States,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,148775.93,22316.39,126459.54,22316.39,0.0,148775.93
+GR-0006,SITE-002,University Clinical Institute - UNI2,NA,United States,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,No,130178.94,19526.84,110652.1,0.0,19526.84,110652.1
+GR-0007,SITE-003,Metro General Hospital - UNI3,NA,United States,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,87567.71,13135.16,74432.55,13135.16,0.0,87567.71
+GR-0008,SITE-003,Metro General Hospital - UNI3,NA,United States,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,140108.34,21016.25,119092.09,21016.25,0.0,140108.34
+GR-0009,SITE-003,Metro General Hospital - UNI3,NA,United States,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,Yes,122594.79,18389.22,104205.57,18389.22,0.0,122594.79
+GR-0010,SITE-004,National Oncology Research Hub - UNI4,NA,United States,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,90564.8,13584.72,76980.08,13584.72,0.0,90564.8
+GR-0011,SITE-004,National Oncology Research Hub - UNI4,NA,United States,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,144903.69,21735.55,123168.14,21735.55,0.0,144903.69
+GR-0012,SITE-004,National Oncology Research Hub - UNI4,NA,United States,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,No,126790.73,19018.61,107772.12,0.0,19018.61,107772.12
+GR-0013,SITE-005,Pacific Rim Clinical Center - UNI5,NA,United States,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,78070.6,11710.59,66360.01,11710.59,0.0,78070.6
+GR-0014,SITE-005,Pacific Rim Clinical Center - UNI5,NA,United States,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,124912.97,18736.95,106176.02,18736.95,0.0,124912.97
+GR-0015,SITE-005,Pacific Rim Clinical Center - UNI5,NA,United States,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,Yes,109298.85,16394.83,92904.02,16394.83,0.0,109298.85
+GR-0016,SITE-006,Royal Memorial Hospital - UNI6,NA,United States,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,92044.84,13806.73,78238.11,13806.73,0.0,92044.84
+GR-0017,SITE-006,Royal Memorial Hospital - UNI6,NA,United States,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,147271.74,22090.76,125180.98,22090.76,0.0,147271.74
+GR-0018,SITE-006,Royal Memorial Hospital - UNI6,NA,United States,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,Yes,128862.77,19329.42,109533.35,19329.42,0.0,128862.77
+GR-0019,SITE-007,Central Academic Medical - UNI7,NA,United States,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,100265.19,15039.78,85225.41,15039.78,0.0,100265.19
+GR-0020,SITE-007,Central Academic Medical - UNI7,NA,United States,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,160424.31,24063.65,136360.66,24063.65,0.0,160424.31
+GR-0021,SITE-007,Central Academic Medical - UNI7,NA,United States,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,Yes,140371.27,21055.69,119315.58,21055.69,0.0,140371.27
+GR-0022,SITE-008,Mercy Regional Research - UNI8,NA,United States,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,95200.76,14280.11,80920.65,14280.11,0.0,95200.76
+GR-0023,SITE-008,Mercy Regional Research - UNI8,NA,United States,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,152321.22,22848.18,129473.04,22848.18,0.0,152321.22
+GR-0024,SITE-008,Mercy Regional Research - UNI8,NA,United States,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,No,133281.07,19992.16,113288.91,0.0,19992.16,113288.91
+GR-0025,SITE-009,Beacon Health Clinical - UNI9,NA,United States,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,89650.29,13447.54,76202.75,13447.54,0.0,89650.29
+GR-0026,SITE-009,Beacon Health Clinical - UNI9,NA,United States,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,143440.46,21516.07,121924.39,21516.07,0.0,143440.46
+GR-0027,SITE-009,Beacon Health Clinical - UNI9,NA,United States,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,Yes,125510.41,18826.56,106683.85,18826.56,0.0,125510.41
+GR-0028,SITE-010,Mount Sinai Affiliate - UNI10,NA,United States,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,65379.99,9807.0,55572.99,9807.0,0.0,65379.99
+GR-0029,SITE-010,Mount Sinai Affiliate - UNI10,NA,United States,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,104607.98,15691.2,88916.78,15691.2,0.0,104607.98
+GR-0030,SITE-010,Mount Sinai Affiliate - UNI10,NA,United States,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,Yes,91531.98,13729.8,77802.18,13729.8,0.0,91531.98
+GR-0031,SITE-011,Charite Partner Clinic - CAN1,NA,Canada,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,110992.4,16648.86,94343.54,16648.86,0.0,110992.4
+GR-0032,SITE-011,Charite Partner Clinic - CAN1,NA,Canada,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,177587.84,26638.18,150949.66,26638.18,0.0,177587.84
+GR-0033,SITE-011,Charite Partner Clinic - CAN1,NA,Canada,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,Yes,155389.36,23308.4,132080.96,23308.4,0.0,155389.36
+GR-0034,SITE-012,Sao Paulo Clinical Unit - CAN2,NA,Canada,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,89136.62,13370.49,75766.13,13370.49,0.0,89136.62
+GR-0035,SITE-012,Sao Paulo Clinical Unit - CAN2,NA,Canada,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,142618.58,21392.79,121225.79,21392.79,0.0,142618.58
+GR-0036,SITE-012,Sao Paulo Clinical Unit - CAN2,NA,Canada,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,Yes,124791.26,18718.69,106072.57,18718.69,0.0,124791.26
+GR-0037,SITE-013,St. Jude Medical Center - CAN3,NA,Canada,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,89517.01,13427.55,76089.46,13427.55,0.0,89517.01
+GR-0038,SITE-013,St. Jude Medical Center - CAN3,NA,Canada,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,143227.22,21484.08,121743.14,21484.08,0.0,143227.22
+GR-0039,SITE-013,St. Jude Medical Center - CAN3,NA,Canada,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,Yes,125323.82,18798.57,106525.25,18798.57,0.0,125323.82
+GR-0040,SITE-014,University Clinical Institute - CAN4,NA,Canada,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,62108.11,9316.22,52791.89,9316.22,0.0,62108.11
+GR-0041,SITE-014,University Clinical Institute - CAN4,NA,Canada,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,99372.98,14905.95,84467.03,14905.95,0.0,99372.98
+GR-0042,SITE-014,University Clinical Institute - CAN4,NA,Canada,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,Yes,86951.36,13042.7,73908.66,13042.7,0.0,86951.36
+GR-0043,SITE-015,Metro General Hospital - MEX1,NA,Mexico,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,108097.08,16214.56,91882.52,16214.56,0.0,108097.08
+GR-0044,SITE-015,Metro General Hospital - MEX1,NA,Mexico,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,172955.32,25943.3,147012.02,25943.3,0.0,172955.32
+GR-0045,SITE-015,Metro General Hospital - MEX1,NA,Mexico,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,Yes,151335.91,22700.39,128635.52,22700.39,0.0,151335.91
+GR-0046,SITE-016,National Oncology Research Hub - MEX2,NA,Mexico,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,77909.21,11686.38,66222.83,11686.38,0.0,77909.21
+GR-0047,SITE-016,National Oncology Research Hub - MEX2,NA,Mexico,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,124654.74,18698.21,105956.53,18698.21,0.0,124654.74
+GR-0048,SITE-016,National Oncology Research Hub - MEX2,NA,Mexico,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,No,109072.89,16360.93,92711.96,0.0,16360.93,92711.96
+GR-0049,SITE-017,Pacific Rim Clinical Center - MEX3,NA,Mexico,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,97078.02,14561.7,82516.32,14561.7,0.0,97078.02
+GR-0050,SITE-017,Pacific Rim Clinical Center - MEX3,NA,Mexico,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,155324.83,23298.72,132026.11,23298.72,0.0,155324.83
+GR-0051,SITE-017,Pacific Rim Clinical Center - MEX3,NA,Mexico,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,Yes,135909.23,20386.38,115522.85,20386.38,0.0,135909.23
+GR-0052,SITE-018,Royal Memorial Hospital - MEX4,NA,Mexico,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,76805.12,11520.77,65284.35,11520.77,0.0,76805.12
+GR-0053,SITE-018,Royal Memorial Hospital - MEX4,NA,Mexico,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,122888.19,18433.23,104454.96,18433.23,0.0,122888.19
+GR-0054,SITE-018,Royal Memorial Hospital - MEX4,NA,Mexico,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,Yes,107527.16,16129.07,91398.09,16129.07,0.0,107527.16
+GR-0055,SITE-019,Central Academic Medical - GER1,EU,Germany,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,68612.4,10291.86,58320.54,10291.86,0.0,68612.4
+GR-0056,SITE-019,Central Academic Medical - GER1,EU,Germany,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,109779.84,16466.98,93312.86,16466.98,0.0,109779.84
+GR-0057,SITE-019,Central Academic Medical - GER1,EU,Germany,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,No,96057.36,14408.6,81648.76,0.0,14408.6,81648.76
+GR-0058,SITE-020,Mercy Regional Research - GER2,EU,Germany,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,49041.17,7356.18,41684.99,7356.18,0.0,49041.17
+GR-0059,SITE-020,Mercy Regional Research - GER2,EU,Germany,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,78465.86,11769.88,66695.98,11769.88,0.0,78465.86
+GR-0060,SITE-020,Mercy Regional Research - GER2,EU,Germany,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,No,68657.63,10298.64,58358.99,0.0,10298.64,58358.99
+GR-0061,SITE-021,Beacon Health Clinical - GER3,EU,Germany,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,62546.17,9381.93,53164.24,9381.93,0.0,62546.17
+GR-0062,SITE-021,Beacon Health Clinical - GER3,EU,Germany,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,100073.87,15011.08,85062.79,15011.08,0.0,100073.87
+GR-0063,SITE-021,Beacon Health Clinical - GER3,EU,Germany,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,Yes,87564.63,13134.69,74429.94,13134.69,0.0,87564.63
+GR-0064,SITE-022,Mount Sinai Affiliate - GER4,EU,Germany,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,58408.37,8761.26,49647.11,8761.26,0.0,58408.37
+GR-0065,SITE-022,Mount Sinai Affiliate - GER4,EU,Germany,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,93453.39,14018.01,79435.38,14018.01,0.0,93453.39
+GR-0066,SITE-022,Mount Sinai Affiliate - GER4,EU,Germany,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,No,81771.71,12265.76,69505.95,0.0,12265.76,69505.95
+GR-0067,SITE-023,Charite Partner Clinic - GER5,EU,Germany,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,64845.86,9726.88,55118.98,9726.88,0.0,64845.86
+GR-0068,SITE-023,Charite Partner Clinic - GER5,EU,Germany,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,103753.38,15563.01,88190.37,15563.01,0.0,103753.38
+GR-0069,SITE-023,Charite Partner Clinic - GER5,EU,Germany,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,No,90784.21,13617.63,77166.58,0.0,13617.63,77166.58
+GR-0070,SITE-024,Sao Paulo Clinical Unit - GER6,EU,Germany,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,61275.92,9191.39,52084.53,9191.39,0.0,61275.92
+GR-0071,SITE-024,Sao Paulo Clinical Unit - GER6,EU,Germany,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,98041.46,14706.22,83335.24,14706.22,0.0,98041.46
+GR-0072,SITE-024,Sao Paulo Clinical Unit - GER6,EU,Germany,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,No,85786.28,12867.94,72918.34,0.0,12867.94,72918.34
+GR-0073,SITE-025,St. Jude Medical Center - UNI1,EU,United Kingdom,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,48632.38,7294.86,41337.52,7294.86,0.0,48632.38
+GR-0074,SITE-025,St. Jude Medical Center - UNI1,EU,United Kingdom,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,77811.81,11671.77,66140.04,11671.77,0.0,77811.81
+GR-0075,SITE-025,St. Jude Medical Center - UNI1,EU,United Kingdom,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,Yes,68085.33,10212.8,57872.53,10212.8,0.0,68085.33
+GR-0076,SITE-026,University Clinical Institute - UNI2,EU,United Kingdom,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,63374.18,9506.13,53868.05,9506.13,0.0,63374.18
+GR-0077,SITE-026,University Clinical Institute - UNI2,EU,United Kingdom,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,101398.68,15209.8,86188.88,15209.8,0.0,101398.68
+GR-0078,SITE-026,University Clinical Institute - UNI2,EU,United Kingdom,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,Yes,88723.85,13308.58,75415.27,13308.58,0.0,88723.85
+GR-0079,SITE-027,Metro General Hospital - UNI3,EU,United Kingdom,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,52076.13,7811.42,44264.71,7811.42,0.0,52076.13
+GR-0080,SITE-027,Metro General Hospital - UNI3,EU,United Kingdom,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,83321.81,12498.27,70823.54,12498.27,0.0,83321.81
+GR-0081,SITE-027,Metro General Hospital - UNI3,EU,United Kingdom,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,Yes,72906.58,10935.99,61970.59,10935.99,0.0,72906.58
+GR-0082,SITE-028,National Oncology Research Hub - UNI4,EU,United Kingdom,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,53795.12,8069.27,45725.85,8069.27,0.0,53795.12
+GR-0083,SITE-028,National Oncology Research Hub - UNI4,EU,United Kingdom,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,86072.19,12910.83,73161.36,12910.83,0.0,86072.19
+GR-0084,SITE-028,National Oncology Research Hub - UNI4,EU,United Kingdom,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,Yes,75313.17,11296.98,64016.19,11296.98,0.0,75313.17
+GR-0085,SITE-029,Pacific Rim Clinical Center - UNI5,EU,United Kingdom,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,73030.45,10954.57,62075.88,10954.57,0.0,73030.45
+GR-0086,SITE-029,Pacific Rim Clinical Center - UNI5,EU,United Kingdom,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,116848.71,17527.31,99321.4,17527.31,0.0,116848.71
+GR-0087,SITE-029,Pacific Rim Clinical Center - UNI5,EU,United Kingdom,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,No,102242.62,15336.39,86906.23,0.0,15336.39,86906.23
+GR-0088,SITE-030,Royal Memorial Hospital - UNI6,EU,United Kingdom,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,58051.96,8707.79,49344.17,8707.79,0.0,58051.96
+GR-0089,SITE-030,Royal Memorial Hospital - UNI6,EU,United Kingdom,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,92883.13,13932.47,78950.66,13932.47,0.0,92883.13
+GR-0090,SITE-030,Royal Memorial Hospital - UNI6,EU,United Kingdom,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,No,81272.74,12190.91,69081.83,0.0,12190.91,69081.83
+GR-0091,SITE-031,Central Academic Medical - FRA1,EU,France,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,60084.67,9012.7,51071.97,9012.7,0.0,60084.67
+GR-0092,SITE-031,Central Academic Medical - FRA1,EU,France,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,96135.47,14420.32,81715.15,14420.32,0.0,96135.47
+GR-0093,SITE-031,Central Academic Medical - FRA1,EU,France,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,Yes,84118.54,12617.78,71500.76,12617.78,0.0,84118.54
+GR-0094,SITE-032,Mercy Regional Research - FRA2,EU,France,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,56350.46,8452.57,47897.89,8452.57,0.0,56350.46
+GR-0095,SITE-032,Mercy Regional Research - FRA2,EU,France,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,90160.74,13524.11,76636.63,13524.11,0.0,90160.74
+GR-0096,SITE-032,Mercy Regional Research - FRA2,EU,France,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,Yes,78890.65,11833.6,67057.05,11833.6,0.0,78890.65
+GR-0097,SITE-033,Beacon Health Clinical - FRA3,EU,France,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,65883.08,9882.46,56000.62,9882.46,0.0,65883.08
+GR-0098,SITE-033,Beacon Health Clinical - FRA3,EU,France,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,105412.93,15811.94,89600.99,15811.94,0.0,105412.93
+GR-0099,SITE-033,Beacon Health Clinical - FRA3,EU,France,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,Yes,92236.32,13835.45,78400.87,13835.45,0.0,92236.32
+GR-0100,SITE-034,Mount Sinai Affiliate - FRA4,EU,France,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,65986.75,9898.01,56088.74,9898.01,0.0,65986.75
+GR-0101,SITE-034,Mount Sinai Affiliate - FRA4,EU,France,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,105578.8,15836.82,89741.98,15836.82,0.0,105578.8
+GR-0102,SITE-034,Mount Sinai Affiliate - FRA4,EU,France,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,Yes,92381.45,13857.22,78524.23,13857.22,0.0,92381.45
+GR-0103,SITE-035,Charite Partner Clinic - FRA5,EU,France,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,59823.29,8973.49,50849.8,8973.49,0.0,59823.29
+GR-0104,SITE-035,Charite Partner Clinic - FRA5,EU,France,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,95717.27,14357.59,81359.68,14357.59,0.0,95717.27
+GR-0105,SITE-035,Charite Partner Clinic - FRA5,EU,France,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,Yes,83752.61,12562.89,71189.72,12562.89,0.0,83752.61
+GR-0106,SITE-036,Sao Paulo Clinical Unit - FRA6,EU,France,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,64927.29,9739.09,55188.2,9739.09,0.0,64927.29
+GR-0107,SITE-036,Sao Paulo Clinical Unit - FRA6,EU,France,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,103883.66,15582.55,88301.11,15582.55,0.0,103883.66
+GR-0108,SITE-036,Sao Paulo Clinical Unit - FRA6,EU,France,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,No,90898.2,13634.73,77263.47,0.0,13634.73,77263.47
+GR-0109,SITE-037,St. Jude Medical Center - JAP1,APAC,Japan,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,59925.03,8988.75,50936.28,8988.75,0.0,59925.03
+GR-0110,SITE-037,St. Jude Medical Center - JAP1,APAC,Japan,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,95880.05,14382.01,81498.04,14382.01,0.0,95880.05
+GR-0111,SITE-037,St. Jude Medical Center - JAP1,APAC,Japan,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,Yes,83895.05,12584.26,71310.79,12584.26,0.0,83895.05
+GR-0112,SITE-038,University Clinical Institute - JAP2,APAC,Japan,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,54142.52,8121.38,46021.14,8121.38,0.0,54142.52
+GR-0113,SITE-038,University Clinical Institute - JAP2,APAC,Japan,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,86628.04,12994.21,73633.83,12994.21,0.0,86628.04
+GR-0114,SITE-038,University Clinical Institute - JAP2,APAC,Japan,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,No,75799.53,11369.93,64429.6,0.0,11369.93,64429.6
+GR-0115,SITE-039,Metro General Hospital - JAP3,APAC,Japan,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,57429.78,8614.47,48815.31,8614.47,0.0,57429.78
+GR-0116,SITE-039,Metro General Hospital - JAP3,APAC,Japan,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,91887.65,13783.15,78104.5,13783.15,0.0,91887.65
+GR-0117,SITE-039,Metro General Hospital - JAP3,APAC,Japan,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,No,80401.69,12060.25,68341.44,0.0,12060.25,68341.44
+GR-0118,SITE-040,National Oncology Research Hub - JAP4,APAC,Japan,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,53652.58,8047.89,45604.69,8047.89,0.0,53652.58
+GR-0119,SITE-040,National Oncology Research Hub - JAP4,APAC,Japan,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,85844.13,12876.62,72967.51,12876.62,0.0,85844.13
+GR-0120,SITE-040,National Oncology Research Hub - JAP4,APAC,Japan,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,Yes,75113.62,11267.04,63846.58,11267.04,0.0,75113.62
+GR-0121,SITE-041,Pacific Rim Clinical Center - SOU1,APAC,South Korea,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,44305.92,6645.89,37660.03,6645.89,0.0,44305.92
+GR-0122,SITE-041,Pacific Rim Clinical Center - SOU1,APAC,South Korea,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,70889.47,10633.42,60256.05,10633.42,0.0,70889.47
+GR-0123,SITE-041,Pacific Rim Clinical Center - SOU1,APAC,South Korea,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,Yes,62028.29,9304.24,52724.05,9304.24,0.0,62028.29
+GR-0124,SITE-042,Royal Memorial Hospital - SOU2,APAC,South Korea,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,45697.79,6854.67,38843.12,6854.67,0.0,45697.79
+GR-0125,SITE-042,Royal Memorial Hospital - SOU2,APAC,South Korea,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,73116.46,10967.47,62148.99,10967.47,0.0,73116.46
+GR-0126,SITE-042,Royal Memorial Hospital - SOU2,APAC,South Korea,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,Yes,63976.9,9596.54,54380.36,9596.54,0.0,63976.9
+GR-0127,SITE-043,Central Academic Medical - SOU3,APAC,South Korea,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,60429.53,9064.43,51365.1,9064.43,0.0,60429.53
+GR-0128,SITE-043,Central Academic Medical - SOU3,APAC,South Korea,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,96687.25,14503.09,82184.16,14503.09,0.0,96687.25
+GR-0129,SITE-043,Central Academic Medical - SOU3,APAC,South Korea,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,No,84601.35,12690.2,71911.15,0.0,12690.2,71911.15
+GR-0130,SITE-044,Mercy Regional Research - SOU4,APAC,South Korea,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,57066.06,8559.91,48506.15,8559.91,0.0,57066.06
+GR-0131,SITE-044,Mercy Regional Research - SOU4,APAC,South Korea,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,91305.7,13695.86,77609.84,13695.86,0.0,91305.7
+GR-0132,SITE-044,Mercy Regional Research - SOU4,APAC,South Korea,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,Yes,79892.49,11983.87,67908.62,11983.87,0.0,79892.49
+GR-0133,SITE-045,Beacon Health Clinical - AUS1,APAC,Australia,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,52068.88,7810.33,44258.55,7810.33,0.0,52068.88
+GR-0134,SITE-045,Beacon Health Clinical - AUS1,APAC,Australia,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,83310.2,12496.53,70813.67,12496.53,0.0,83310.2
+GR-0135,SITE-045,Beacon Health Clinical - AUS1,APAC,Australia,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,Yes,72896.43,10934.46,61961.97,10934.46,0.0,72896.43
+GR-0136,SITE-046,Mount Sinai Affiliate - AUS2,APAC,Australia,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,59758.38,8963.76,50794.62,8963.76,0.0,59758.38
+GR-0137,SITE-046,Mount Sinai Affiliate - AUS2,APAC,Australia,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,95613.41,14342.01,81271.4,14342.01,0.0,95613.41
+GR-0138,SITE-046,Mount Sinai Affiliate - AUS2,APAC,Australia,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,Yes,83661.73,12549.26,71112.47,12549.26,0.0,83661.73
+GR-0139,SITE-047,Charite Partner Clinic - AUS3,APAC,Australia,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,61611.79,9241.77,52370.02,9241.77,0.0,61611.79
+GR-0140,SITE-047,Charite Partner Clinic - AUS3,APAC,Australia,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,98578.86,14786.83,83792.03,14786.83,0.0,98578.86
+GR-0141,SITE-047,Charite Partner Clinic - AUS3,APAC,Australia,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,Yes,86256.5,12938.48,73318.02,12938.48,0.0,86256.5
+GR-0142,SITE-048,Sao Paulo Clinical Unit - AUS4,APAC,Australia,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,44224.03,6633.6,37590.43,6633.6,0.0,44224.03
+GR-0143,SITE-048,Sao Paulo Clinical Unit - AUS4,APAC,Australia,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,70758.45,10613.77,60144.68,10613.77,0.0,70758.45
+GR-0144,SITE-048,Sao Paulo Clinical Unit - AUS4,APAC,Australia,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,Yes,61913.65,9287.05,52626.6,9287.05,0.0,61913.65
+GR-0145,SITE-049,St. Jude Medical Center - BRA1,LATAM,Brazil,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,30871.31,4630.7,26240.61,4630.7,0.0,30871.31
+GR-0146,SITE-049,St. Jude Medical Center - BRA1,LATAM,Brazil,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,49394.1,7409.12,41984.98,7409.12,0.0,49394.1
+GR-0147,SITE-049,St. Jude Medical Center - BRA1,LATAM,Brazil,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,No,43219.83,6482.97,36736.86,0.0,6482.97,36736.86
+GR-0148,SITE-050,University Clinical Institute - BRA2,LATAM,Brazil,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,41276.09,6191.41,35084.68,6191.41,0.0,41276.09
+GR-0149,SITE-050,University Clinical Institute - BRA2,LATAM,Brazil,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,66041.74,9906.26,56135.48,9906.26,0.0,66041.74
+GR-0150,SITE-050,University Clinical Institute - BRA2,LATAM,Brazil,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,Yes,57786.52,8667.98,49118.54,8667.98,0.0,57786.52
+GR-0151,SITE-051,Metro General Hospital - BRA3,LATAM,Brazil,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,38096.37,5714.46,32381.91,5714.46,0.0,38096.37
+GR-0152,SITE-051,Metro General Hospital - BRA3,LATAM,Brazil,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,60954.19,9143.13,51811.06,9143.13,0.0,60954.19
+GR-0153,SITE-051,Metro General Hospital - BRA3,LATAM,Brazil,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,No,53334.91,8000.24,45334.67,0.0,8000.24,45334.67
+GR-0154,SITE-052,National Oncology Research Hub - BRA4,LATAM,Brazil,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,43443.47,6516.52,36926.95,6516.52,0.0,43443.47
+GR-0155,SITE-052,National Oncology Research Hub - BRA4,LATAM,Brazil,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,69509.55,10426.43,59083.12,10426.43,0.0,69509.55
+GR-0156,SITE-052,National Oncology Research Hub - BRA4,LATAM,Brazil,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,No,60820.85,9123.13,51697.72,0.0,9123.13,51697.72
+GR-0157,SITE-053,Pacific Rim Clinical Center - ARG1,LATAM,Argentina,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,32523.82,4878.57,27645.25,4878.57,0.0,32523.82
+GR-0158,SITE-053,Pacific Rim Clinical Center - ARG1,LATAM,Argentina,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,52038.12,7805.72,44232.4,7805.72,0.0,52038.12
+GR-0159,SITE-053,Pacific Rim Clinical Center - ARG1,LATAM,Argentina,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,No,45533.35,6830.0,38703.35,0.0,6830.0,38703.35
+GR-0160,SITE-054,Royal Memorial Hospital - ARG2,LATAM,Argentina,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,34702.66,5205.4,29497.26,5205.4,0.0,34702.66
+GR-0161,SITE-054,Royal Memorial Hospital - ARG2,LATAM,Argentina,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,55524.26,8328.64,47195.62,8328.64,0.0,55524.26
+GR-0162,SITE-054,Royal Memorial Hospital - ARG2,LATAM,Argentina,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,No,48583.73,7287.56,41296.17,0.0,7287.56,41296.17
+GR-0163,SITE-055,Central Academic Medical - ARG3,LATAM,Argentina,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,41322.26,6198.34,35123.92,6198.34,0.0,41322.26
+GR-0164,SITE-055,Central Academic Medical - ARG3,LATAM,Argentina,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,66115.61,9917.34,56198.27,9917.34,0.0,66115.61
+GR-0165,SITE-055,Central Academic Medical - ARG3,LATAM,Argentina,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,Yes,57851.16,8677.67,49173.49,8677.67,0.0,57851.16
+GR-0166,SITE-056,Mercy Regional Research - ARG4,LATAM,Argentina,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,39745.38,5961.81,33783.57,5961.81,0.0,39745.38
+GR-0167,SITE-056,Mercy Regional Research - ARG4,LATAM,Argentina,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,63592.6,9538.89,54053.71,9538.89,0.0,63592.6
+GR-0168,SITE-056,Mercy Regional Research - ARG4,LATAM,Argentina,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,No,55643.53,8346.53,47297.0,0.0,8346.53,47297.0
+GR-0169,SITE-057,Beacon Health Clinical - CHI1,LATAM,Chile,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,38757.0,5813.55,32943.45,5813.55,0.0,38757.0
+GR-0170,SITE-057,Beacon Health Clinical - CHI1,LATAM,Chile,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,62011.2,9301.68,52709.52,9301.68,0.0,62011.2
+GR-0171,SITE-057,Beacon Health Clinical - CHI1,LATAM,Chile,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,No,54259.8,8138.97,46120.83,0.0,8138.97,46120.83
+GR-0172,SITE-058,Mount Sinai Affiliate - CHI2,LATAM,Chile,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,29202.44,4380.37,24822.07,4380.37,0.0,29202.44
+GR-0173,SITE-058,Mount Sinai Affiliate - CHI2,LATAM,Chile,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,46723.9,7008.58,39715.32,7008.58,0.0,46723.9
+GR-0174,SITE-058,Mount Sinai Affiliate - CHI2,LATAM,Chile,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,No,40883.41,6132.51,34750.9,0.0,6132.51,34750.9
+GR-0175,SITE-059,Charite Partner Clinic - CHI3,LATAM,Chile,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,38361.95,5754.29,32607.66,5754.29,0.0,38361.95
+GR-0176,SITE-059,Charite Partner Clinic - CHI3,LATAM,Chile,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,61379.12,9206.87,52172.25,9206.87,0.0,61379.12
+GR-0177,SITE-059,Charite Partner Clinic - CHI3,LATAM,Chile,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,Yes,53706.73,8056.01,45650.72,8056.01,0.0,53706.73
+GR-0178,SITE-060,Sao Paulo Clinical Unit - CHI4,LATAM,Chile,MS1: Site Activation & First Patient Screened,2025-03-15,Yes,35508.04,5326.21,30181.83,5326.21,0.0,35508.04
+GR-0179,SITE-060,Sao Paulo Clinical Unit - CHI4,LATAM,Chile,MS2: 50% Randomization Target Achieved,2025-10-30,Yes,56812.87,8521.93,48290.94,8521.93,0.0,56812.87
+GR-0180,SITE-060,Sao Paulo Clinical Unit - CHI4,LATAM,Chile,MS3: Primary Endpoint & CRF Database Lock,2026-06-15,No,49711.26,7456.69,42254.57,0.0,7456.69,42254.57
