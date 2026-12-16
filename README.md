@@ -1,5 +1,7 @@
 # Clinical Trial Site Enrollment, Protocol Deviation & CRO Budget EVM Tracker
 
+**Live Streamlit App:** [https://pritampalit-official-clinical-trial-enrollment-evm-t-app-eug935.streamlit.app/](https://pritampalit-official-clinical-trial-enrollment-evm-t-app-eug935.streamlit.app/)
+
 End-to-end Phase III clinical operations analytics, Earned Value Management (EVM), Z-score site quality surveillance, and automated investigator grant holdback reconciliation across **60 hospital trial sites**, **12 countries**, **4 clinical regions** (`NA`, `EU`, `APAC`, `LATAM`), and **18 monthly reporting periods** (`4,800` patient screening records, `seed=42`).
 
 ## Key Verified Results (M01–M18 Portfolio Readout)
